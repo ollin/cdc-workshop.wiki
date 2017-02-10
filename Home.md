@@ -1,16 +1,16 @@
-# Abstract
+## Abstract 
 
 a
 
-# Jan Wloka
+## About Jan Wloka
 
 a
 
-# About Miko Nieminen
+## About Miko Nieminen
 
 a
 
-# About Oliver Nautsch
+## About Oliver Nautsch
 
 a
 
