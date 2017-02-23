@@ -14,9 +14,9 @@ Jan Wloka is a software engineer at heart, works at a small software engineering
 
 ## About Miko Nieminen
 
-a
+developer @ *Quatico*
 
 ## About Oliver Nautsch
 
-a
+Oliver Nautsch - Software Crafter - Continuous Delivery Enthusiast - jug.ch President - ...running... - ollispieps@twitter - helping teams to build better software, faster and with fun.
 
