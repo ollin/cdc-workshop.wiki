@@ -14,7 +14,7 @@ Jan Wloka is a software engineer at heart, works at a small software engineering
 
 ## About Miko Nieminen
 
-developer @ *Quatico*
+Miko Nieminen loves the art of software engineering. Complex and especially distributed systems are his passion. Like Jan, Miko works at Quatico. You can find him on Twitter @miko_nieminen.
 
 ## About Oliver Nautsch
 
